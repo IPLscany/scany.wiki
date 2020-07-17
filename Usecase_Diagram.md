@@ -1,0 +1,1 @@
+![Usecase_Diagram](https://github.com/IPLscany/scany/blob/master/Usecase_Diagram_ver.1.0.svg)
