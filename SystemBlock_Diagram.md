@@ -1,0 +1,1 @@
+![](https://github.com/IPLscany/scany/blob/master/Scany_SystemBlockDiagram_ver.1.0.jpg)
