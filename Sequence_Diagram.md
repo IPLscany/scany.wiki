@@ -1,0 +1,1 @@
+![](https://github.com/IPLscany/scany/blob/master/Sequence_Diagram_ver.1.1.svg)
